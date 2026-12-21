@@ -1,0 +1,7 @@
+.DS_Store
+ios/build/
+ios/DerivedData/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios/LEOR.xcodeproj/xcuserdata/
+ios/LEOR.xcodeproj/project.xcworkspace/xcuserdata/
