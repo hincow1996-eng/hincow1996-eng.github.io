@@ -321,7 +321,531 @@ table.form-table td::before{color:#9aa1b2}
 .hk-hno,.hk-hname,.hk-gc b,.hk-rec-row b,.hk-hodds b{color:#f4f6fa}
 .hk-hjt-l b{color:#e8eaf0}
 }
-</style><title>香港賽馬數據預測</title><meta name="description" content="香港賽事卡：勝出機會、步速、檔位同近績"/></head><body><div class="wrap"><p class="banner">模型未過樣本外驗證，唔代表有優勢</p><main><h1>香港賽馬數據預測</h1><p class="muted">揀一個賽日，睇成張賽事卡。呢度只顯示資料同模型估計。</p><section class="home-section"><h2>最近賽日</h2><div class="meeting-list"><a href="#/meetings/2026-12-20/ST/">2026-12-20<!-- -->　<!-- -->沙田<!-- -->　<!-- -->11<!-- --> 場</a><a href="#/meetings/2026-12-16/HV/">2026-12-16<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a><a href="#/meetings/2026-12-13/ST/">2026-12-13<!-- -->　<!-- -->沙田<!-- -->　<!-- -->10<!-- --> 場</a><a href="#/meetings/2026-12-09/HV/">2026-12-09<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a><a href="#/meetings/2026-12-06/ST/">2026-12-06<!-- -->　<!-- -->沙田<!-- -->　<!-- -->11<!-- --> 場</a><a href="#/meetings/2026-12-02/HV/">2026-12-02<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a><a href="#/meetings/2026-11-29/ST/">2026-11-29<!-- -->　<!-- -->沙田<!-- -->　<!-- -->11<!-- --> 場</a><a href="#/meetings/2026-11-25/HV/">2026-11-25<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a></div></section><section class="home-section" id="years"><h2>舊賽日：按年份揀</h2><p class="muted">撳一個年份，先列出嗰年嘅賽日。全部 <!-- -->3614<!-- --> 個賽日。</p><nav class="year-picker" aria-label="按年份揀賽日"><a class="year-chip" href="#/years/2026/">2026</a><a class="year-chip" href="#/years/2025/">2025</a><a class="year-chip" href="#/years/2024/">2024</a><a class="year-chip" href="#/years/2023/">2023</a><a class="year-chip" href="#/years/2022/">2022</a><a class="year-chip" href="#/years/2021/">2021</a><a class="year-chip" href="#/years/2020/">2020</a><a class="year-chip" href="#/years/2019/">2019</a><a class="year-chip" href="#/years/2018/">2018</a><a class="year-chip" href="#/years/2017/">2017</a><a class="year-chip" href="#/years/2016/">2016</a><a class="year-chip" href="#/years/2015/">2015</a><a class="year-chip" href="#/years/2014/">2014</a><a class="year-chip" href="#/years/2013/">2013</a><a class="year-chip" href="#/years/2012/">2012</a><a class="year-chip" href="#/years/2011/">2011</a><a class="year-chip" href="#/years/2010/">2010</a><a class="year-chip" href="#/years/2009/">2009</a><a class="year-chip" href="#/years/2008/">2008</a><a class="year-chip" href="#/years/2007/">2007</a><a class="year-chip" href="#/years/2006/">2006</a><a class="year-chip" href="#/years/2005/">2005</a><a class="year-chip" href="#/years/2004/">2004</a><a class="year-chip" href="#/years/2003/">2003</a><a class="year-chip" href="#/years/2002/">2002</a><a class="year-chip" href="#/years/2001/">2001</a><a class="year-chip" href="#/years/2000/">2000</a><a class="year-chip" href="#/years/1999/">1999</a><a class="year-chip" href="#/years/1998/">1998</a><a class="year-chip" href="#/years/1997/">1997</a><a class="year-chip" href="#/years/1996/">1996</a><a class="year-chip" href="#/years/1995/">1995</a><a class="year-chip" href="#/years/1994/">1994</a><a class="year-chip" href="#/years/1993/">1993</a><a class="year-chip" href="#/years/1992/">1992</a><a class="year-chip" href="#/years/1991/">1991</a><a class="year-chip" href="#/years/1990/">1990</a><a class="year-chip" href="#/years/1989/">1989</a><a class="year-chip" href="#/years/1988/">1988</a><a class="year-chip" href="#/years/1987/">1987</a><a class="year-chip" href="#/years/1986/">1986</a><a class="year-chip" href="#/years/1985/">1985</a><a class="year-chip" href="#/years/1984/">1984</a><a class="year-chip" href="#/years/1983/">1983</a><a class="year-chip" href="#/years/1982/">1982</a><a class="year-chip" href="#/years/1981/">1981</a><a class="year-chip" href="#/years/1980/">1980</a><a class="year-chip" href="#/years/1979/">1979</a><a class="year-chip" href="#/years/1977/">1977</a></nav></section></main><!--$--><!--/$--></div><script>(function () {
+
+/* ===== preview: white page background, theme colour #00CEC8 (2026-12-21) ===== */
+html,body{background:#ffffff}
+@media (max-width:800px){
+/* page background -> white */
+body[data-hk-page]{background:#ffffff}
+body[data-hk-page] .wrap{background:#ffffff}
+.hk-rinfo{background:#ffffff}
+/* text sitting directly on the white page background -> dark */
+.hk-rinfo-l{color:#111111}
+.hk-rinfo-sub{color:#444444}
+.hk-foot{color:#444444}
+.hk-foot-disc{color:#7a3e12}
+.hk-empty{color:#444444}
+.hk-rinfo .hk-st-done{color:#1f6b2a}
+.hk-rinfo .hk-st-done:before{background:#2e9b3e}
+/* theme colour -> #00CEC8 */
+.hk-top{background:#00CEC8}
+.hk-tab.on{background:#00CEC8}
+.hk-home-chip.on{background:#00CEC8}
+.hk-meet-venue{border-bottom:3px solid #00CEC8;border-image:none}
+.hk-meet-row:before,.hk-home-row:before{background:#00CEC8}
+}
+/* phone lists -> white base (rows, year grid, meeting list, venue title) */
+.hk-home-row,.hk-meet-row,.hk-home-grid,.hk-meet-venue{background:#ffffff}
+.hk-home-row:active,.hk-meet-row:active{background:#f2fbfb}
+.hk-home-row,.hk-meet-row{color:#111111;border-bottom-color:#dcdfe3}
+.hk-meet-venue{color:#111111}
+.hk-home-date,.hk-home-wk,.hk-home-l1x,.hk-home-l1,.hk-home-l1 b,.hk-meet-l1,.hk-meet-l1 b{color:#111111}
+.hk-home-l1x[hidden]+.hk-home-l1b{color:#111111}
+.hk-home-l1b,.hk-meet-time,.hk-meet-no,.hk-meet-l2{color:#333333}
+.hk-home-yr,.hk-home-l2,.hk-st,.hk-home-chev{color:#555555}
+.hk-st-done{color:#1f6b2a}
+.hk-st-done:before{background:#2e9b3e}
+.hk-meet-left,.hk-home-left{border-right-color:#e3e6ea}
+.hk-home-cnt{background:#eef1f5;color:#333333}
+/* unselected year chips on white */
+.hk-home-chip{background:#ffffff;border-color:#b9c2cf;color:#222222}
+.hk-home-chip.on{background:#00CEC8;border-color:#00CEC8;color:#0a0f1f}
+
+/* ===== preview: race card page light (2026-12-21 17:02) ===== */
+@media (max-width:800px){
+body[data-hk-page="race"] .hk-tabs{background:#ffffff;border-bottom-color:#d5d9de}
+body[data-hk-page="race"] .hk-tab{color:#444444;border-right-color:#e3e6ea}
+body[data-hk-page="race"] .hk-tab.on{background:#00CEC8;color:#0a0f1f}
+body[data-hk-page="race"] .hk-card{background:#ffffff;border-color:#e3e6ea}
+body[data-hk-page="race"] .hk-swt th,body[data-hk-page="race"] .hk-swt td{background:#ffffff;border-bottom-color:#e3e6ea;color:#111111}
+body[data-hk-page="race"] .hk-swt thead th{background:#f3f5f7;color:#222222;border-bottom-color:#cfd5dc}
+body[data-hk-page="race"] .hk-swt thead th span{color:#555555}
+body[data-hk-page="race"] .hk-swt td.hk-swc{border-left-color:#eef0f3;color:#111111}
+body[data-hk-page="race"] .hk-swt td.hk-swc-mix,body[data-hk-page="race"] .hk-swt thead th.hk-swc-mix{color:#0b6b80}
+body[data-hk-page="race"] .hk-swt tr.hk-wd td{background:#f6f7f8}
+body[data-hk-page="race"] .hk-fx3{border-right-color:#d5d9de;box-shadow:4px 0 6px -4px rgba(0,0,0,.25)}
+body[data-hk-page="race"] .hk-no,body[data-hk-page="race"] .hk-nm-1{color:#111111}
+body[data-hk-page="race"] .hk-gear{color:#555555}
+body[data-hk-page="race"] .hk-jt{color:#333333}
+body[data-hk-page="race"] .hk-jtl{color:#666666}
+body[data-hk-page="race"] .hk-wd .hk-nm-t,body[data-hk-page="race"] .hk-wd .hk-no{color:#777777}
+body[data-hk-page="race"] .hk-pl{background:#e5e7eb;color:#222222}
+body[data-hk-page="race"] .hk-pl-1{background:#f2c200;color:#3a2c00}
+body[data-hk-page="race"] .hk-pl-2{background:#c9ced6;color:#1f2937}
+body[data-hk-page="race"] .hk-pl-3{background:#d9a066;color:#3b2208}
+body[data-hk-page="race"] .hk-pl-wd{background:#fbe3e0;color:#a1261a}
+body[data-hk-page="race"] .hk-pl-dh{color:#555555}
+body[data-hk-page="race"] .hk-sw-link{color:#0b5f8a}
+body[data-hk-page="race"] .hk-silk-ph{background:#e5e7eb}
+}
+
+/* ===== preview: wide screens use phone home/years interface (2026-12-21 17:09) ===== */
+@media (min-width:801px){
+body[data-hk-page="home"],body[data-hk-page="years"]{background:#ffffff;color:#111111}
+body[data-hk-page="home"] .wrap,body[data-hk-page="years"] .wrap{padding:0 0 28px;max-width:none;background:#ffffff}
+body[data-hk-page="home"] .hk-home-view,body[data-hk-page="years"] .hk-home-view{display:block}
+body[data-hk-page="home"] main>h1,body[data-hk-page="home"] main>p.muted,body[data-hk-page="home"] main>section.home-section,
+body[data-hk-page="years"] main>h1,body[data-hk-page="years"] main>p.muted,body[data-hk-page="years"] main>section.home-section,body[data-hk-page="years"] main>p{display:none}
+body[data-hk-page="home"] .hk-top .hk-home{visibility:hidden}
+body[data-hk-page="home"] .hk-top,body[data-hk-page="years"] .hk-top{background:#00CEC8;color:#0a0f1f;position:sticky;top:0;z-index:20;box-shadow:0 1px 0 rgba(255,255,255,.12)}
+body[data-hk-page="home"] .hk-top-in,body[data-hk-page="years"] .hk-top-in{display:grid;grid-template-columns:80px 1fr 80px;align-items:center;height:48px;padding:0 8px}
+body[data-hk-page="home"] .hk-top-title,body[data-hk-page="years"] .hk-top-title{text-align:center;font-size:19px;font-weight:700;letter-spacing:1px;white-space:nowrap;color:#0a0f1f}
+body[data-hk-page="home"] .hk-top a,body[data-hk-page="years"] .hk-top a{color:#0a0f1f;text-decoration:none;font-size:16px;font-weight:700}
+body[data-hk-page="home"] .hk-home,body[data-hk-page="years"] .hk-home{text-align:right;padding-right:6px}
+body[data-hk-page="home"] .hk-home-sec,body[data-hk-page="years"] .hk-home-sec{margin-top:0}
+body[data-hk-page="home"] .hk-home-h,body[data-hk-page="years"] .hk-home-h{background:#1d2029;color:#c9cedb;font-size:15px;font-weight:700;padding:8px 14px;display:flex;justify-content:space-between;align-items:center}
+body[data-hk-page="home"] .hk-home-h-sub,body[data-hk-page="years"] .hk-home-h-sub{font-weight:500;font-size:13px;color:#9aa1b2}
+body[data-hk-page="home"] .hk-home-row,body[data-hk-page="years"] .hk-home-row{display:grid;grid-template-columns:84px minmax(0,1fr) auto 16px;align-items:center;background:#ffffff;border-bottom:1px solid #dcdfe3;min-height:84px;color:#111111;text-decoration:none;position:relative}
+body[data-hk-page="home"] .hk-home-row:before,body[data-hk-page="years"] .hk-home-row:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#00CEC8}
+body[data-hk-page="home"] .hk-home-row:active,body[data-hk-page="years"] .hk-home-row:active{background:#f2fbfb}
+body[data-hk-page="home"] .hk-home-left,body[data-hk-page="years"] .hk-home-left{text-align:center;border-right:1px solid #e3e6ea;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:8px 4px 8px 8px;line-height:1.25}
+body[data-hk-page="home"] .hk-home-date,body[data-hk-page="years"] .hk-home-date,body[data-hk-page="home"] .hk-home-wk,body[data-hk-page="years"] .hk-home-wk{font-weight:700;color:#111111}
+body[data-hk-page="home"] .hk-home-date,body[data-hk-page="years"] .hk-home-date{font-size:19px}
+body[data-hk-page="home"] .hk-home-wk,body[data-hk-page="years"] .hk-home-wk{font-size:15px}
+body[data-hk-page="home"] .hk-home-yr,body[data-hk-page="years"] .hk-home-yr{font-size:12px;color:#555555}
+body[data-hk-page="home"] .hk-home-mid,body[data-hk-page="years"] .hk-home-mid{padding:10px 8px 10px 16px;min-width:0}
+body[data-hk-page="home"] .hk-home-l1,body[data-hk-page="years"] .hk-home-l1{display:flex;align-items:baseline;gap:8px;font-size:20px;line-height:1.3;color:#111111}
+body[data-hk-page="home"] .hk-home-l1 b,body[data-hk-page="years"] .hk-home-l1 b{font-weight:800;color:#111111}
+body[data-hk-page="home"] .hk-home-cnt,body[data-hk-page="years"] .hk-home-cnt{font-size:13px;background:#eef1f5;color:#333333;border-radius:10px;padding:1px 8px}
+body[data-hk-page="home"] .hk-home-l2,body[data-hk-page="years"] .hk-home-l2{font-size:14px;color:#555555;margin-top:2px;line-height:1.35}
+body[data-hk-page="home"] .hk-home-l2 span,body[data-hk-page="years"] .hk-home-l2 span{display:block}
+body[data-hk-page="home"] .hk-home-l2:empty,body[data-hk-page="years"] .hk-home-l2:empty{display:none}
+body[data-hk-page="home"] .hk-home-right,body[data-hk-page="years"] .hk-home-right{padding:0 2px 0 4px;white-space:nowrap}
+body[data-hk-page="home"] .hk-st,body[data-hk-page="years"] .hk-st{font-size:13px;color:#555555}
+body[data-hk-page="home"] .hk-st:before,body[data-hk-page="years"] .hk-st:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:#b8bdc5;margin-right:5px;vertical-align:-1px}
+body[data-hk-page="home"] .hk-st-done,body[data-hk-page="years"] .hk-st-done{color:#1f6b2a}
+body[data-hk-page="home"] .hk-st-done:before,body[data-hk-page="years"] .hk-st-done:before{background:#2e9b3e}
+body[data-hk-page="home"] .hk-home-chev,body[data-hk-page="years"] .hk-home-chev{color:#555555;font-size:24px;padding-right:6px;text-align:center;line-height:1}
+body[data-hk-page="home"] .hk-home-grid,body[data-hk-page="years"] .hk-home-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;padding:12px 12px 14px;background:#ffffff}
+body[data-hk-page="home"] .hk-home-chip,body[data-hk-page="years"] .hk-home-chip{display:flex;align-items:center;justify-content:center;height:38px;border:1px solid #b9c2cf;border-radius:6px;background:#ffffff;color:#222222;font-size:15px;font-weight:600;text-decoration:none}
+body[data-hk-page="home"] .hk-home-chip.on,body[data-hk-page="years"] .hk-home-chip.on{background:#00CEC8;border-color:#00CEC8;color:#0a0f1f;font-weight:800}
+}
+
+/* ===== preview: wide screens use phone meeting/race interface (2026-12-21 17:12) ===== */
+@media (min-width:801px){
+body[data-hk-page]{background:#eceef1;color:#111}
+body[data-hk-page] .wrap{padding:0 0 28px;max-width:none}
+body[data-hk-page] .banner{margin:0;border:0;border-radius:0;background:#fff4c2;color:#6b4a00;font-size:13px;padding:6px 12px;font-weight:600;text-align:center}
+.hk-top{background:#1b3f8b;color:#fff;position:sticky;top:0;z-index:20}
+.hk-top-in{display:grid;grid-template-columns:80px 1fr 80px;align-items:center;height:48px;padding:0 8px}
+.hk-top-title{text-align:center;font-size:19px;font-weight:700;letter-spacing:1px;white-space:nowrap}
+.hk-top a{color:#fff;text-decoration:none;font-size:16px}
+.hk-home{text-align:right;padding-right:6px}
+body[data-hk-page] main>p:first-child{display:none}
+body[data-hk-page="meeting"] main>h1,body[data-hk-page="meeting"] main>.race-list{display:none}
+body[data-hk-page="race"] main>section.card,body[data-hk-page="race"] main>p.muted,body[data-hk-page="race"] main>div.card{display:none}
+body[data-hk-page="horse"] main>h1,body[data-hk-page="horse"] main>p.muted{display:none}
+
+/* meeting */
+.hk-meet-venue{background:#fff;text-align:center;font-size:17px;font-weight:700;color:#1b3f8b;padding:12px 0 8px;border-bottom:3px solid #f2c200}
+.hk-meet-date{background:#e3e6ea;color:#333;font-size:15px;font-weight:700;padding:8px 14px}
+.hk-meet-row{display:grid;grid-template-columns:84px minmax(0,1fr) auto;align-items:center;background:#fff;border-bottom:1px solid #dcdfe3;min-height:84px;color:#111;text-decoration:none;position:relative}
+.hk-meet-row:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#3a8f3a}
+.hk-meet-left{text-align:center;border-right:1px solid #e3e6ea;padding:10px 4px 10px 8px}
+.hk-meet-time{font-size:17px;color:#333;line-height:1.3}
+.hk-meet-time:empty{display:none}
+.hk-meet-no{font-size:17px;font-weight:700;color:#222;line-height:1.3}
+.hk-meet-mid{padding:10px 10px 10px 16px;min-width:0}
+.hk-meet-l1{font-size:20px;line-height:1.35;color:#111}
+.hk-meet-l1 b{font-weight:800}
+.hk-meet-l2{font-size:15px;color:#333;margin-top:3px;line-height:1.35}
+.hk-meet-right{padding:0 12px 0 4px;white-space:nowrap}
+.hk-st{font-size:14px;color:#555}
+.hk-st:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:#b8bdc5;margin-right:5px;vertical-align:-1px}
+.hk-st-done{color:#1f6b2a}
+.hk-st-done:before{background:#2e9b3e}
+
+/* race tabs */
+.hk-tabs{display:flex;overflow-x:auto;background:#fff;border-bottom:1px solid #d5d9de;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.hk-tabs::-webkit-scrollbar{display:none}
+.hk-tab{flex:0 0 auto;min-width:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:7px 8px 6px;color:#6b7280;text-decoration:none;border-right:1px solid #eceef1;font-size:15px;line-height:1.3;border-bottom:3px solid #3a8f3a}
+.hk-tab-t{font-size:15px}
+.hk-tab-ico{font-size:18px;line-height:1.1}
+.hk-tab.on{background:#1b3f8b;color:#fff;border-bottom-color:#1b3f8b;font-weight:700}
+.hk-rinfo{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;background:#eceef1}
+.hk-rinfo-l{font-size:16px;color:#222;min-width:0}
+.hk-rinfo-sub{font-size:13px;color:#555;margin-top:2px;line-height:1.35}
+.hk-rinfo-r{white-space:nowrap}
+
+/* runner card */
+.hk-card{background:#fff;margin:0 8px 10px;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,.06);overflow:hidden}
+.hk-runcard{margin-top:0}
+.hk-rh,.hk-run{display:grid;align-items:center;column-gap:3px;padding:0 6px 0 4px}
+.hk-rh.pla,.hk-run.pla{grid-template-columns:23px 29px minmax(0,1fr) 72px 32px 34px 34px 41px}
+.hk-rh.nopla,.hk-run.nopla{grid-template-columns:24px 30px minmax(0,1fr) 78px 38px 40px 44px}
+/* races without official result: no 名次 column */
+.hk-rh.pla.nores,.hk-run.pla.nores{grid-template-columns:24px 30px minmax(0,1fr) 82px 40px 40px 46px}
+.hk-rh.nopla.nores,.hk-run.nopla.nores{grid-template-columns:24px 30px minmax(0,1fr) 86px 44px 48px}
+/* result races without place odds */
+.hk-rh.nopla,.hk-run.nopla{grid-template-columns:24px 30px minmax(0,1fr) 80px 38px 40px 46px}
+/* small phones */
+@media (max-width:370px){.hk-rh.pla,.hk-run.pla{grid-template-columns:22px 28px minmax(0,1fr) 66px 30px 32px 32px 38px}.hk-nm-1{font-size:16px}}
+.hk-rh{min-height:36px;border-bottom:1px solid #d5d9de;color:#333;font-size:13px;font-weight:700}
+.hk-rh-l{grid-column:1 / 4;padding-left:4px;white-space:nowrap}
+.hk-rh-p{text-align:center}
+.hk-rh-o{text-align:right;white-space:nowrap}
+.hk-rh-m{color:#1b3f8b}
+.hk-run{min-height:74px;border-bottom:1px solid #e3e6ea;cursor:pointer;padding-top:6px;padding-bottom:6px}
+.hk-run.open{background:#f3f6fb}
+.hk-no{font-size:22px;font-weight:800;text-align:center;color:#111}
+.hk-silkbox{display:flex;justify-content:center}
+.hk-silk{width:28px;height:35px;object-fit:contain;display:block}
+.hk-silk-ph{border-radius:4px;background:#e5e7eb}
+.hk-nm{min-width:0;padding-left:3px}
+.hk-nm-1{font-size:17px;font-weight:800;line-height:1.3;color:#111;display:flex;align-items:center;flex-wrap:wrap;gap:2px 4px}
+.hk-nm-t{white-space:nowrap}
+.hk-gear-l{line-height:1.25;margin:1px 0 1px}
+.hk-gear{font-size:12px;font-weight:600;color:#555}
+.hk-jt{font-size:13px;color:#333;line-height:1.35;white-space:nowrap}
+.hk-nm .hk-jt{font-size:12.5px}
+.hk-nm .hk-jtl{margin-right:3px}
+.hk-jtl{display:inline-block;color:#8a9099;margin-right:4px;font-size:12px}
+.hk-boxes{display:flex;flex-direction:column;gap:4px}
+.hk-bx{background:#f1f2f4;border-radius:5px;display:flex;justify-content:space-between;align-items:baseline;padding:2px 5px;font-size:12px;color:#666;white-space:nowrap}
+.hk-bx b{color:#111;font-size:14px;font-weight:700;margin-left:3px}
+.hk-plc{text-align:center}
+.hk-pl{display:inline-block;min-width:24px;height:24px;line-height:24px;border-radius:12px;background:#e5e7eb;color:#222;font-weight:800;font-size:14px;padding:0 3px}
+.hk-pl-1{background:#f2c200;color:#3a2c00}
+.hk-pl-2{background:#c9ced6;color:#1f2937}
+.hk-pl-3{background:#d9a066;color:#3b2208}
+.hk-pl-wd{background:#fbe3e0;color:#a1261a;font-size:12px;border-radius:5px;min-width:0;padding:0 4px}
+.hk-pl-x{font-size:11px;border-radius:5px;min-width:0;padding:0 3px;white-space:normal;line-height:1.2;height:auto;padding-top:3px;padding-bottom:3px}
+.hk-pl-dh{display:block;font-size:10px;color:#666}
+.hk-od{text-align:right;font-size:15px;color:#111;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hk-mx{font-weight:700;color:#1b3f8b;font-size:14px}
+.hk-wd .hk-nm-t,.hk-wd .hk-no{color:#888}
+.hk-tag-wd{font-size:12px;font-weight:700;color:#a1261a;border:1px solid #e6b3ad;border-radius:4px;padding:0 4px}
+.hk-tag-x{font-size:11px;font-weight:600;color:#8a5a00;border:1px solid #e2c7a8;border-radius:4px;padding:0 3px}
+.hk-more{background:#f3f6fb;border-bottom:1px solid #e3e6ea;padding:8px 12px 10px}
+.hk-more[hidden]{display:none}
+.hk-more dl{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:5px 8px;margin:0;font-size:14px}
+.hk-more dt{color:#5b6470;font-weight:600;white-space:nowrap}
+.hk-more dd{margin:0;color:#111}
+.hk-more-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+.hk-more-note{font-size:13px;color:#6b4a00}
+.hk-more-link{display:inline-flex;align-items:center;min-height:36px;padding:2px 12px;border:1px solid #1b3f8b;border-radius:18px;color:#1b3f8b;font-weight:700;white-space:nowrap;margin-left:auto;text-decoration:none}
+.hk-empty{padding:18px 14px;color:#666;font-size:15px}
+.hk-foot{padding:4px 14px 10px;font-size:12.5px;color:#555;line-height:1.5}
+.hk-foot-disc{color:#6b4a00;font-weight:600;margin-top:2px}
+
+/* horse page */
+.hk-strip{display:flex;overflow-x:auto;background:#e6e9ee;padding:8px 6px 6px;gap:4px;scrollbar-width:none}
+.hk-strip::-webkit-scrollbar{display:none}
+.hk-strip-i{flex:0 0 auto;width:74px;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#333}
+.hk-strip-c{width:54px;height:54px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;border:2px solid transparent}
+.hk-strip-i.on .hk-strip-c{border-color:#1b3f8b}
+.hk-silk-lg{width:32px;height:40px}
+.hk-strip-t{font-size:12px;margin-top:3px;white-space:nowrap;max-width:74px;overflow:hidden;text-overflow:ellipsis}
+.hk-strip-i.on .hk-strip-t{color:#1b3f8b;font-weight:700}
+.hk-ctx{font-size:13px;color:#555;padding:8px 14px 6px}
+.hk-hcard{padding:12px 0 0}
+.hk-hhead{display:flex;align-items:center;gap:10px;padding:0 14px 10px}
+.hk-hno{font-size:34px;font-weight:800;line-height:1}
+.hk-hname{font-size:24px;font-weight:800;display:flex;align-items:center;gap:6px}
+.hk-hid{padding:0 14px;color:#666}
+.hk-hjt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:4px 14px 10px;align-items:center}
+.hk-hjt-l .hk-jt{font-size:15px;line-height:1.6}
+.hk-hjt-l .hk-jtl{display:block;font-size:12px;margin:0}
+.hk-hjt-l b{font-weight:700}
+.hk-hodds{display:flex;border:1px solid #d5d9de;border-radius:6px;overflow:hidden}
+.hk-hodds div{padding:4px 9px;text-align:center;border-left:1px solid #e3e6ea;min-width:48px}
+.hk-hodds div:first-child{border-left:0}
+.hk-hodds span{display:block;font-size:12px;color:#666}
+.hk-hodds b{font-size:16px}
+.hk-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #e3e6ea}
+.hk-gc{padding:8px 14px;border-bottom:1px solid #e3e6ea;display:flex;justify-content:space-between;align-items:baseline;gap:6px;min-width:0}
+.hk-gc:nth-child(odd){border-right:1px solid #e3e6ea}
+.hk-gc span{font-size:13px;color:#555;white-space:nowrap}
+.hk-gc b{font-size:17px;font-weight:700;text-align:right}
+.hk-rec{padding:10px 0 8px}
+.hk-rec-row{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.hk-rec-row span{display:block;font-size:13px;color:#555}
+.hk-rec-row b{font-size:22px}
+.hk-rec-note{font-size:12px;color:#777;text-align:center;margin-top:6px}
+.hk-form-h{font-size:16px;margin:12px 14px 6px}
+body[data-hk-page="horse"] main>div.card,body[data-hk-page="horse"] main>p{margin-left:8px;margin-right:8px}
+body[data-hk-page="horse"] main>div.card{background:#fff;border:0;border-radius:8px;padding:6px 8px}
+table.form-table,table.form-table thead,table.form-table tbody{display:block;width:100%}
+table.form-table thead{display:none}
+table.form-table tr{display:grid;grid-template-columns:1.4fr 0.9fr 0.7fr 0.8fr;gap:6px 8px;border:0;border-bottom:1px solid #e3e6ea;background:transparent;margin:0;padding:8px 2px}
+table.form-table td{display:block;border:0;padding:0;font-size:15px;line-height:1.3}
+table.form-table td::before{content:attr(data-label);display:block;color:#6b7280;font-size:12px;font-weight:600}
+}
+@media (min-width:801px){
+body[data-hk-page="home"] main>h1,body[data-hk-page="home"] main>p.muted,body[data-hk-page="home"] main>section.home-section,
+body[data-hk-page="years"] main>h1,body[data-hk-page="years"] main>p.muted,body[data-hk-page="years"] main>section.home-section,body[data-hk-page="years"] main>p{display:none}
+body[data-hk-page="home"] .hk-top .hk-home{visibility:hidden}
+.hk-home-sec{margin-top:0}
+.hk-home-h{background:#e3e6ea;color:#333;font-size:15px;font-weight:700;padding:8px 14px;display:flex;justify-content:space-between;align-items:center}
+.hk-home-h-sub{font-weight:500;font-size:13px;color:#666}
+.hk-home-row{display:grid;grid-template-columns:84px minmax(0,1fr) auto 16px;align-items:center;background:#fff;border-bottom:1px solid #dcdfe3;min-height:84px;color:#111;text-decoration:none;position:relative}
+.hk-home-row:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#3a8f3a}
+.hk-home-row:active{background:#f3f6fb}
+.hk-home-left{text-align:center;border-right:1px solid #e3e6ea;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:8px 4px 8px 8px;line-height:1.25}
+.hk-home-date{font-size:19px;font-weight:700;color:#222}
+.hk-home-wk{font-size:15px;font-weight:700;color:#222}
+.hk-home-yr{font-size:12px;color:#777}
+.hk-home-mid{padding:10px 8px 10px 16px;min-width:0}
+.hk-home-l1x{font-size:19px;font-weight:800;line-height:1.3;color:#111}
+.hk-home-l1x[hidden]{display:none}
+.hk-home-l1b{display:flex;align-items:baseline;gap:8px;font-size:15px;margin-top:2px;color:#333}
+.hk-home-l1x[hidden]+.hk-home-l1b{font-size:19px;color:#111;margin-top:0}
+.hk-home-l1b b{font-weight:700}
+.hk-home-cnt{font-size:13px;color:#444;background:#eef1f5;border-radius:10px;padding:1px 8px}
+.hk-home-l2{font-size:14px;color:#555;margin-top:2px;line-height:1.35}
+.hk-home-l2:empty{display:none}
+.hk-home-right{padding:0 2px 0 4px;white-space:nowrap}
+.hk-home-right .hk-st{font-size:13px}
+.hk-home-chev{color:#9aa1ab;font-size:24px;padding-right:6px;text-align:center;line-height:1}
+.hk-home-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:12px 12px 14px;background:#fff}
+.hk-home-chip{display:flex;align-items:center;justify-content:center;height:38px;border:1px solid #c9d2e3;border-radius:6px;background:#f7f9fc;color:#1b3f8b;font-size:15px;font-weight:600;text-decoration:none}
+.hk-home-chip.on{background:#1b3f8b;border-color:#1b3f8b;color:#fff}
+}
+@media (min-width:801px){
+.hk-home-l1{display:flex;align-items:baseline;gap:8px;font-size:20px;line-height:1.3}
+.hk-home-l1 b{font-weight:800}
+.hk-home-l2 span{display:block}
+.hk-home-right .hk-st{font-size:13px}
+}
+@media (min-width:801px){
+.hk-swipe{overflow:hidden}
+.hk-sw-hint{display:none}
+.hk-sw{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.hk-swt{border-collapse:separate;border-spacing:0;width:max-content;min-width:100%;font-variant-numeric:tabular-nums}
+.hk-swt th,.hk-swt td{padding:0;background:#fff;border-bottom:1px solid #e3e6ea;vertical-align:middle}
+.hk-swt thead th{background:#fff;border-bottom:1px solid #d5d9de;color:#333;font-size:12.5px;font-weight:700;text-align:center;padding:8px 4px;white-space:nowrap;line-height:1.25}
+.hk-swt thead th span{font-weight:600;color:#666;font-size:11.5px}
+.hk-fx{position:sticky;z-index:2}
+.hk-fx1{left:0;width:28px;min-width:28px}
+.hk-fx2{left:28px;width:32px;min-width:32px}
+.hk-fx3{left:60px;width:110px;min-width:110px;max-width:110px;box-shadow:4px 0 6px -4px rgba(0,0,0,.28);border-right:1px solid #e3e6ea}
+.hk-swt thead .hk-fx1{text-align:center}
+.hk-swt thead .hk-fx3{text-align:left;padding-left:8px}
+.hk-swt td.hk-fx1 .hk-no{font-size:21px}
+.hk-swt td.hk-fx2 .hk-silkbox{display:flex;justify-content:center}
+.hk-swt td.hk-fx3{padding:7px 4px 7px 5px}
+.hk-swt td.hk-fx3 .hk-nm-t{white-space:normal}
+.hk-sw-end{width:0;min-width:0;padding:0!important;border:0!important;border-left:0!important}
+.hk-swt td.hk-fx3 .hk-nm-1{font-size:16.5px}
+.hk-nm-a{color:inherit;text-decoration:none}
+.hk-swt td.hk-swc{text-align:center;font-size:15px;color:#111;padding:6px 5px;border-left:1px solid #f0f2f4;white-space:nowrap}
+.hk-swt td.hk-swc-mix{color:#1b3f8b;font-weight:700}
+.hk-swt thead th.hk-swc-mix{color:#1b3f8b}
+.hk-swt td.hk-swc-l6,.hk-swt td.hk-swc-pace{font-size:13.5px}
+.hk-sw-link{display:inline-block;color:#1b3f8b;font-size:13px;font-weight:700;text-decoration:none;padding:4px 2px}
+.hk-swt tr.hk-wd td{background:#f6f7f8}
+}
+@media (min-width:801px){
+:root{--au:linear-gradient(115deg,#38d9f0 0%,#6ff0b8 24%,#4f7df5 50%,#9b5cf6 74%,#ec5fc8 100%)}
+body[data-hk-page]{background:#0b0c11;color:#e8eaf0}
+body[data-hk-page] .wrap{background:#0b0c11}
+.hk-top{background:var(--au);color:#0a0f1f;box-shadow:0 1px 0 rgba(255,255,255,.12)}
+.hk-top a{color:#0a0f1f;font-weight:700}
+.hk-top-title{color:#0a0f1f;text-shadow:0 1px 0 rgba(255,255,255,.25)}
+body[data-hk-page] .banner{background:#3a3108;color:#ffe27a;border-bottom:1px solid #5a4a0c}
+/* surfaces */
+.hk-card,.hk-meet-row,.hk-home-row,.hk-tabs,.hk-home-grid,.hk-meet-venue{background:#15171f}
+.hk-card{box-shadow:none;border:1px solid #232634}
+.hk-meet-row,.hk-home-row{color:#eef0f5;border-bottom-color:#262a36}
+.hk-meet-row:before,.hk-home-row:before{background:linear-gradient(180deg,#38d9f0,#6ff0b8 35%,#9b5cf6 70%,#ec5fc8)}
+.hk-meet-venue{color:#eef0f5;border-bottom:3px solid transparent;border-image:var(--au) 1}
+.hk-meet-date,.hk-home-h{background:#1d2029;color:#c9cedb}
+.hk-home-h-sub{color:#9aa1b2}
+.hk-rinfo{background:#0b0c11}
+.hk-rinfo-l{color:#eef0f5}
+.hk-rinfo-sub{color:#aab1c2}
+.hk-meet-time,.hk-meet-no,.hk-meet-l2{color:#d3d7e2}
+.hk-meet-l1,.hk-meet-l1 b{color:#f4f6fa}
+.hk-meet-left,.hk-home-left{border-right-color:#2a2e3b}
+.hk-home-date,.hk-home-wk{color:#f1f3f8}
+.hk-home-yr{color:#9aa1b2}
+.hk-home-l1x{color:#f6f7fb}
+.hk-home-l1b{color:#cfd4e0}
+.hk-home-l1x[hidden]+.hk-home-l1b{color:#f6f7fb}
+.hk-home-cnt{background:#262a38;color:#dfe3ee}
+.hk-home-l2{color:#aab1c2}
+.hk-home-chev{color:#7d8598}
+.hk-home-row:active,.hk-meet-row:active{background:#1c1f2a}
+/* status */
+.hk-st{color:#aab1c2}
+.hk-st:before{background:#6b7280}
+.hk-st-done{color:#6fe39a}
+.hk-st-done:before{background:#3ddc84}
+/* tabs */
+.hk-tabs{border-bottom-color:#262a36}
+.hk-tab{color:#9aa1b2;border-right-color:#232634;border-bottom-color:#2f8f6a}
+.hk-tab.on{background:var(--au);color:#0a0f1f;border-bottom-color:transparent;font-weight:800}
+/* race table */
+.hk-swt th,.hk-swt td{background:#15171f;border-bottom-color:#262a36;color:#eef0f5}
+.hk-swt thead th{background:#1b1e28;color:#c9cedb;border-bottom-color:#2c3040}
+.hk-swt thead th span{color:#9aa1b2}
+.hk-fx3{border-right-color:#2c3040;box-shadow:4px 0 8px -4px rgba(0,0,0,.8)}
+.hk-swt td.hk-swc{border-left-color:#222532;color:#eef0f5}
+.hk-swt td.hk-swc-mix,.hk-swt thead th.hk-swc-mix{color:#7fe3f5}
+.hk-swt tr.hk-wd td{background:#101219}
+.hk-no{color:#f6f7fb}
+.hk-nm-1{color:#f6f7fb}
+.hk-gear{color:#aab1c2}
+.hk-jt{color:#cfd4e0}
+.hk-jtl{color:#8b93a6}
+.hk-wd .hk-nm-t,.hk-wd .hk-no{color:#7d8598}
+.hk-pl{background:#3a3f4d;color:#f1f3f8}
+.hk-pl-1{background:#f2c200;color:#3a2c00}
+.hk-pl-2{background:#c9ced6;color:#1f2937}
+.hk-pl-3{background:#d9a066;color:#3b2208}
+.hk-pl-wd{background:#4a1f1c;color:#ff9d92}
+.hk-pl-dh{color:#aab1c2}
+.hk-tag-wd{color:#ff9d92;border-color:#7a3a34}
+.hk-tag-x{color:#ffd27a;border-color:#7a6230}
+.hk-sw-link{color:#7fe3f5}
+.hk-silk-ph{background:#2a2e3b}
+.hk-empty{color:#aab1c2}
+.hk-foot{color:#aab1c2}
+.hk-foot-disc{color:#ffe27a}
+/* year chips */
+.hk-home-chip{background:#15171f;border-color:#2f3444;color:#dfe3ee}
+.hk-home-chip.on{background:var(--au);border-color:transparent;color:#0a0f1f;font-weight:800}
+/* horse / meeting misc */
+.hk-more{background:#1b1e28;border-bottom-color:#262a36}
+.hk-more dt{color:#9aa1b2}
+.hk-more dd{color:#eef0f5}
+.hk-more-link{border-color:#7fe3f5;color:#7fe3f5}
+.hk-strip-i{color:#cfd4e0}
+.hk-strip-i.on .hk-strip-t{color:#7fe3f5}
+.hk-ctx,.hk-hid{color:#aab1c2}
+.hk-rec-note{color:#9aa1b2}
+body[data-hk-page="horse"] main>div.card{background:#15171f;color:#eef0f5}
+table.form-table tr{border-bottom-color:#262a36;color:#eef0f5}
+table.form-table td{color:#eef0f5}
+table.form-table td::before{color:#9aa1b2}
+.hk-form-h{color:#eef0f5}
+}
+@media (min-width:801px){
+.hk-home-l1,.hk-home-l1 b{color:#f6f7fb}
+.hk-strip{background:#15171f}
+.hk-strip-c{background:#f4f5f8}
+.hk-hodds{border-color:#2c3040}
+.hk-hodds div{border-left-color:#2c3040}
+.hk-hodds span{color:#9aa1b2}
+.hk-grid{border-top-color:#262a36}
+.hk-gc{border-bottom-color:#262a36}
+.hk-gc:nth-child(odd){border-right-color:#262a36}
+.hk-gc span,.hk-rec-row span{color:#9aa1b2}
+.hk-hno,.hk-hname,.hk-gc b,.hk-rec-row b,.hk-hodds b{color:#f4f6fa}
+.hk-hjt-l b{color:#e8eaf0}
+}
+@media (min-width:801px){
+/* page background -> white */
+body[data-hk-page]{background:#ffffff}
+body[data-hk-page] .wrap{background:#ffffff}
+.hk-rinfo{background:#ffffff}
+/* text sitting directly on the white page background -> dark */
+.hk-rinfo-l{color:#111111}
+.hk-rinfo-sub{color:#444444}
+.hk-foot{color:#444444}
+.hk-foot-disc{color:#7a3e12}
+.hk-empty{color:#444444}
+.hk-rinfo .hk-st-done{color:#1f6b2a}
+.hk-rinfo .hk-st-done:before{background:#2e9b3e}
+/* theme colour -> #00CEC8 */
+.hk-top{background:#00CEC8}
+.hk-tab.on{background:#00CEC8}
+.hk-home-chip.on{background:#00CEC8}
+.hk-meet-venue{border-bottom:3px solid #00CEC8;border-image:none}
+.hk-meet-row:before,.hk-home-row:before{background:#00CEC8}
+}
+@media (min-width:801px){
+body[data-hk-page="race"] .hk-tabs{background:#ffffff;border-bottom-color:#d5d9de}
+body[data-hk-page="race"] .hk-tab{color:#444444;border-right-color:#e3e6ea}
+body[data-hk-page="race"] .hk-tab.on{background:#00CEC8;color:#0a0f1f}
+body[data-hk-page="race"] .hk-card{background:#ffffff;border-color:#e3e6ea}
+body[data-hk-page="race"] .hk-swt th,body[data-hk-page="race"] .hk-swt td{background:#ffffff;border-bottom-color:#e3e6ea;color:#111111}
+body[data-hk-page="race"] .hk-swt thead th{background:#f3f5f7;color:#222222;border-bottom-color:#cfd5dc}
+body[data-hk-page="race"] .hk-swt thead th span{color:#555555}
+body[data-hk-page="race"] .hk-swt td.hk-swc{border-left-color:#eef0f3;color:#111111}
+body[data-hk-page="race"] .hk-swt td.hk-swc-mix,body[data-hk-page="race"] .hk-swt thead th.hk-swc-mix{color:#0b6b80}
+body[data-hk-page="race"] .hk-swt tr.hk-wd td{background:#f6f7f8}
+body[data-hk-page="race"] .hk-fx3{border-right-color:#d5d9de;box-shadow:4px 0 6px -4px rgba(0,0,0,.25)}
+body[data-hk-page="race"] .hk-no,body[data-hk-page="race"] .hk-nm-1{color:#111111}
+body[data-hk-page="race"] .hk-gear{color:#555555}
+body[data-hk-page="race"] .hk-jt{color:#333333}
+body[data-hk-page="race"] .hk-jtl{color:#666666}
+body[data-hk-page="race"] .hk-wd .hk-nm-t,body[data-hk-page="race"] .hk-wd .hk-no{color:#777777}
+body[data-hk-page="race"] .hk-pl{background:#e5e7eb;color:#222222}
+body[data-hk-page="race"] .hk-pl-1{background:#f2c200;color:#3a2c00}
+body[data-hk-page="race"] .hk-pl-2{background:#c9ced6;color:#1f2937}
+body[data-hk-page="race"] .hk-pl-3{background:#d9a066;color:#3b2208}
+body[data-hk-page="race"] .hk-pl-wd{background:#fbe3e0;color:#a1261a}
+body[data-hk-page="race"] .hk-pl-dh{color:#555555}
+body[data-hk-page="race"] .hk-sw-link{color:#0b5f8a}
+body[data-hk-page="race"] .hk-silk-ph{background:#e5e7eb}
+}
+@media (min-width:801px){
+body[data-hk-page="meeting"] .hk-meet,body[data-hk-page="race"] .hk-race{max-width:none}
+}
+
+/* ===== preview: wide meeting page white rows, same as phone (2026-12-21 17:12) ===== */
+@media (min-width:801px){
+body[data-hk-page="meeting"] .hk-meet-row,body[data-hk-page="meeting"] .hk-meet-venue{background:#ffffff}
+body[data-hk-page="meeting"] .hk-meet-row:active{background:#f2fbfb}
+body[data-hk-page="meeting"] .hk-meet-row{color:#111111;border-bottom-color:#dcdfe3}
+body[data-hk-page="meeting"] .hk-meet-venue{color:#111111;border-bottom:3px solid #00CEC8;border-image:none}
+body[data-hk-page="meeting"] .hk-meet-l1,body[data-hk-page="meeting"] .hk-meet-l1 b{color:#111111}
+body[data-hk-page="meeting"] .hk-meet-time,body[data-hk-page="meeting"] .hk-meet-no,body[data-hk-page="meeting"] .hk-meet-l2{color:#333333}
+body[data-hk-page="meeting"] .hk-st{color:#555555}
+body[data-hk-page="meeting"] .hk-st-done{color:#1f6b2a}
+body[data-hk-page="meeting"] .hk-st-done:before{background:#2e9b3e}
+body[data-hk-page="meeting"] .hk-meet-left{border-right-color:#e3e6ea}
+body[data-hk-page="meeting"] .hk-meet-row:before{background:#00CEC8}
+}
+
+/* ===== preview: wide screens keep phone app size, centred (2026-12-21 17:17) ===== */
+@media (min-width:801px){
+html,body{background:#f2f3f5}
+body .wrap,body[data-hk-page] .wrap{width:390px;max-width:390px;margin:0 auto;background:#ffffff;min-height:100vh;box-shadow:0 0 0 1px #e3e6ea;box-sizing:border-box}
+body[data-hk-page="home"] .hk-home-grid,body[data-hk-page="years"] .hk-home-grid{grid-template-columns:repeat(5,1fr)}
+}
+
+/* ===== preview: horse page light (2026-12-21 17:22) ===== */
+body[data-hk-page="horse"] .hk-strip{background:#f3f5f7;border-bottom:1px solid #e3e6ea}
+body[data-hk-page="horse"] .hk-strip-i{color:#333333}
+body[data-hk-page="horse"] .hk-strip-c{background:#ffffff;border-color:#d5d9de}
+body[data-hk-page="horse"] .hk-strip-i.on .hk-strip-c{border-color:#00CEC8;box-shadow:0 0 0 1px #00CEC8}
+body[data-hk-page="horse"] .hk-strip-i.on .hk-strip-t{color:#0b6b80;font-weight:700}
+body[data-hk-page="horse"] .hk-ctx,body[data-hk-page="horse"] .hk-hid{color:#444444}
+body[data-hk-page="horse"] .hk-card{background:#ffffff;border:1px solid #e3e6ea;box-shadow:none;color:#111111}
+body[data-hk-page="horse"] main>div.card{background:#ffffff;border:1px solid #e3e6ea;color:#111111}
+body[data-hk-page="horse"] .hk-hno,body[data-hk-page="horse"] .hk-hname{color:#111111}
+body[data-hk-page="horse"] .hk-hjt-l b{color:#111111}
+body[data-hk-page="horse"] .hk-jt{color:#333333}
+body[data-hk-page="horse"] .hk-jtl{color:#555555}
+body[data-hk-page="horse"] .hk-hodds{border-color:#d5d9de;background:#ffffff}
+body[data-hk-page="horse"] .hk-hodds div{border-left-color:#e3e6ea}
+body[data-hk-page="horse"] .hk-hodds span{color:#555555}
+body[data-hk-page="horse"] .hk-hodds b{color:#111111}
+body[data-hk-page="horse"] .hk-grid{border-top-color:#e3e6ea}
+body[data-hk-page="horse"] .hk-gc{border-bottom-color:#e3e6ea}
+body[data-hk-page="horse"] .hk-gc:nth-child(odd){border-right-color:#e3e6ea}
+body[data-hk-page="horse"] .hk-gc span,body[data-hk-page="horse"] .hk-rec-row span{color:#555555}
+body[data-hk-page="horse"] .hk-gc b,body[data-hk-page="horse"] .hk-rec-row b{color:#111111}
+body[data-hk-page="horse"] .hk-rec-note{color:#555555}
+body[data-hk-page="horse"] .hk-form-h{color:#111111}
+body[data-hk-page="horse"] table.form-table tr{border-bottom-color:#e3e6ea;color:#111111}
+body[data-hk-page="horse"] table.form-table td{color:#111111}
+body[data-hk-page="horse"] table.form-table td::before{color:#555555}
+body[data-hk-page="horse"] table.form-table a{color:#0b5f8a}
+body[data-hk-page="horse"] .hk-silk-ph{background:#e5e7eb}
+</style><title>香港賽馬數據預測</title><meta name="description" content="香港賽事卡：勝出機會、步速、檔位同近績"/></head><body><div class="wrap"><main><h1>香港賽馬數據預測</h1><p class="muted">揀一個賽日，睇成張賽事卡。呢度只顯示資料同模型估計。</p><section class="home-section"><h2>最近賽日</h2><div class="meeting-list"><a href="#/meetings/2026-12-20/ST/">2026-12-20<!-- -->　<!-- -->沙田<!-- -->　<!-- -->11<!-- --> 場</a><a href="#/meetings/2026-12-16/HV/">2026-12-16<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a><a href="#/meetings/2026-12-13/ST/">2026-12-13<!-- -->　<!-- -->沙田<!-- -->　<!-- -->10<!-- --> 場</a><a href="#/meetings/2026-12-09/HV/">2026-12-09<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a><a href="#/meetings/2026-12-06/ST/">2026-12-06<!-- -->　<!-- -->沙田<!-- -->　<!-- -->11<!-- --> 場</a><a href="#/meetings/2026-12-02/HV/">2026-12-02<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a><a href="#/meetings/2026-11-29/ST/">2026-11-29<!-- -->　<!-- -->沙田<!-- -->　<!-- -->11<!-- --> 場</a><a href="#/meetings/2026-11-25/HV/">2026-11-25<!-- -->　<!-- -->跑馬地<!-- -->　<!-- -->9<!-- --> 場</a></div></section><section class="home-section" id="years"><h2>舊賽日：按年份揀</h2><p class="muted">撳一個年份，先列出嗰年嘅賽日。全部 <!-- -->3614<!-- --> 個賽日。</p><nav class="year-picker" aria-label="按年份揀賽日"><a class="year-chip" href="#/years/2026/">2026</a><a class="year-chip" href="#/years/2025/">2025</a><a class="year-chip" href="#/years/2024/">2024</a><a class="year-chip" href="#/years/2023/">2023</a><a class="year-chip" href="#/years/2022/">2022</a><a class="year-chip" href="#/years/2021/">2021</a><a class="year-chip" href="#/years/2020/">2020</a><a class="year-chip" href="#/years/2019/">2019</a><a class="year-chip" href="#/years/2018/">2018</a><a class="year-chip" href="#/years/2017/">2017</a><a class="year-chip" href="#/years/2016/">2016</a><a class="year-chip" href="#/years/2015/">2015</a><a class="year-chip" href="#/years/2014/">2014</a><a class="year-chip" href="#/years/2013/">2013</a><a class="year-chip" href="#/years/2012/">2012</a><a class="year-chip" href="#/years/2011/">2011</a><a class="year-chip" href="#/years/2010/">2010</a><a class="year-chip" href="#/years/2009/">2009</a><a class="year-chip" href="#/years/2008/">2008</a><a class="year-chip" href="#/years/2007/">2007</a><a class="year-chip" href="#/years/2006/">2006</a><a class="year-chip" href="#/years/2005/">2005</a><a class="year-chip" href="#/years/2004/">2004</a><a class="year-chip" href="#/years/2003/">2003</a><a class="year-chip" href="#/years/2002/">2002</a><a class="year-chip" href="#/years/2001/">2001</a><a class="year-chip" href="#/years/2000/">2000</a><a class="year-chip" href="#/years/1999/">1999</a><a class="year-chip" href="#/years/1998/">1998</a><a class="year-chip" href="#/years/1997/">1997</a><a class="year-chip" href="#/years/1996/">1996</a><a class="year-chip" href="#/years/1995/">1995</a><a class="year-chip" href="#/years/1994/">1994</a><a class="year-chip" href="#/years/1993/">1993</a><a class="year-chip" href="#/years/1992/">1992</a><a class="year-chip" href="#/years/1991/">1991</a><a class="year-chip" href="#/years/1990/">1990</a><a class="year-chip" href="#/years/1989/">1989</a><a class="year-chip" href="#/years/1988/">1988</a><a class="year-chip" href="#/years/1987/">1987</a><a class="year-chip" href="#/years/1986/">1986</a><a class="year-chip" href="#/years/1985/">1985</a><a class="year-chip" href="#/years/1984/">1984</a><a class="year-chip" href="#/years/1983/">1983</a><a class="year-chip" href="#/years/1982/">1982</a><a class="year-chip" href="#/years/1981/">1981</a><a class="year-chip" href="#/years/1980/">1980</a><a class="year-chip" href="#/years/1979/">1979</a><a class="year-chip" href="#/years/1977/">1977</a></nav></section></main><!--$--><!--/$--></div><script>(function () {
   var cache = {};
   var homeMain = null;
   function mainEl() { return document.querySelector("main"); }
@@ -411,7 +935,7 @@ table.form-table td::before{color:#9aa1b2}
 })();
 </script><script>
 (function () {
-  var mq = window.matchMedia("(max-width: 800px)");
+  var mq = window.matchMedia("(min-width: 0px)"); /* preview 17:17: phone layout on all widths */
   var WK = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
   var extra = null, extraP = null;
   var yearCache = {};
@@ -696,8 +1220,7 @@ table.form-table td::before{color:#9aa1b2}
     var srcNote = pr.runners.map(function (x) { return x.note; }).filter(function (n) { return n === "臨場獨贏" || n === "賽後獨贏"; })[0] || "";
     foot.innerHTML = (!list.length ? '' : '<div>按馬號排列。' + (res ? '名次、完成時間、頭馬距離同位置派彩為官方賽果。' : '未有官方賽果。') + '</div>') +
       (srcNote ? '<div>獨贏：' + esc(srcNote) + (hasPlace ? '；位置：' + esc((extra.placeSrc || {})[date + "|" + venue] || "臨場") + '位置賠率' : '') + '。</div>' : '') +
-      '<div>混合＝模型兩段式混合勝率。左右滑動可以睇基本面、公眾隱含、檔位、負磅、近績' + (res ? '、完成時間、頭馬距離、位置派彩' : '') + '等欄位；撳馬名睇馬匹資料。</div>' +
-      '<div class="hk-foot-disc">模型未過樣本外驗證，唔代表有優勢</div>';
+      '<div>混合＝模型兩段式混合勝率。左右滑動可以睇基本面、公眾隱含、檔位、負磅、近績' + (res ? '、完成時間、頭馬距離、位置派彩' : '') + '等欄位；撳馬名睇馬匹資料。</div>';
     box.appendChild(foot);
     main.appendChild(box);
 
@@ -715,7 +1238,7 @@ table.form-table td::before{color:#9aa1b2}
       });
       tabs.innerHTML = h;
       var on = tabs.querySelector(".hk-tab.on");
-      if (on) tabs.scrollLeft = Math.max(0, on.offsetLeft - tabs.clientWidth / 2 + on.clientWidth / 2);
+      if (on) tabs.scrollLeft = Math.max(0, on.getBoundingClientRect().left - tabs.getBoundingClientRect().left + tabs.scrollLeft - tabs.clientWidth / 2 + on.clientWidth / 2);
     }).catch(function () {});
   }
 
@@ -850,7 +1373,7 @@ table.form-table td::before{color:#9aa1b2}
       html += '<h2 class="hk-form-h">往績</h2>';
       box.innerHTML = html;
       var on = box.querySelector(".hk-strip-i.on");
-      if (on) { var st = box.querySelector(".hk-strip"); st.scrollLeft = Math.max(0, on.offsetLeft - st.clientWidth / 2 + on.clientWidth / 2); }
+      if (on) { var st = box.querySelector(".hk-strip"); st.scrollLeft = Math.max(0, on.getBoundingClientRect().left - st.getBoundingClientRect().left + st.scrollLeft - st.clientWidth / 2 + on.clientWidth / 2); }
     });
   }
 
@@ -967,7 +1490,7 @@ table.form-table td::before{color:#9aa1b2}
   function enhance() {
     var main = document.querySelector("main");
     if (!main) return;
-    if (!mq.matches) { if (main.hasAttribute("data-hk")) clean(main); removeTop(); return; }
+    if (!mq.matches) { var pw = hashParts().parts; var wideHome = !pw.length || (pw[0] === "years" && pw[1]) || (pw[0] === "meetings" && pw[1] && pw[2]) || (pw[0] === "races" && pw[1] && pw[2] && pw[3]); if (!wideHome) { if (main.hasAttribute("data-hk")) clean(main); removeTop(); return; } }
     var hp = hashParts(), p = hp.parts;
     if (p[0] === "meetings" && p[1] && p[2]) {
       var h1 = txt(main.querySelector("h1"));
@@ -976,7 +1499,7 @@ table.form-table td::before{color:#9aa1b2}
       buildMeeting(main, p[1], p[2]);
     } else if (p[0] === "races" && p[1] && p[2] && p[3]) {
       if (!main.querySelector("table")) return;
-      topbar(main, "race", "#/meetings/" + p[1] + "/" + p[2] + "/", "賽事卡");
+      topbar(main, "race", "#/meetings/" + p[1] + "/" + p[2] + "/", "RACE");
       buildRace(main, p[1], p[2], p[3]);
     } else if (p[0] === "horses" && p[1]) {
       if (!main.querySelector("h1")) return;
@@ -984,8 +1507,8 @@ table.form-table td::before{color:#9aa1b2}
     } else if (!p.length || (p[0] === "years" && p[1])) {
       if (!main.querySelector(".meeting-list")) { removeTop(); return; }
       if (main.hasAttribute("data-hk") && main.getAttribute("data-hk").indexOf("home|") !== 0) clean(main);
-      if (!p.length) topbar(main, "home", "", "香港賽馬");
-      else topbar(main, "years", "#/", "香港賽馬");
+      if (!p.length) topbar(main, "home", "", "LEOR");
+      else topbar(main, "years", "#/", "LEOR");
       buildHome(main, p.length ? p[1] : "");
     } else {
       removeTop();
