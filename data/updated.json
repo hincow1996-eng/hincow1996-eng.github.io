@@ -1,5 +1,5 @@
 {
- "data_updated_hkt": "2026-12-23 20:29:33",
+ "data_updated_hkt": "2026-12-23 20:32:34",
  "changed_races": [
   "2026-12-23|HV|1",
   "2026-12-23|HV|2",
@@ -13,8 +13,7 @@
  ],
  "files": [
   "data/2026.b64",
-  "data/updated.json"
+  "data/hkjc_extra.json"
  ],
- "layout": "hkjc",
- "note": "repair_missing_races_t51"
+ "layout": "hkjc"
 }
