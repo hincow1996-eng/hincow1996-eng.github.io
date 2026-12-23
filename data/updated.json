@@ -1,5 +1,5 @@
 {
- "data_updated_hkt": "2026-12-23 18:59:13",
+ "data_updated_hkt": "2026-12-23 19:00:08",
  "changed_races": [
   "2026-12-23|HV|1",
   "2026-12-23|HV|2",
@@ -22,7 +22,8 @@
   "data/horses-K.b64",
   "data/horses-L.b64",
   "data/horses-M.b64",
-  "index.html"
+  "index.html",
+  "data/hk_analysis.json"
  ],
  "layout": "hkjc"
 }
