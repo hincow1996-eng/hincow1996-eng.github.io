@@ -1,5 +1,5 @@
 {
- "data_updated_hkt": "2026-12-26 12:58:39",
+ "data_updated_hkt": "2026-12-26 13:25:05",
  "changed_races": [
   "2026-12-23|HV|1",
   "2026-12-23|HV|2",
@@ -29,5 +29,5 @@
   "data/hk_analysis.json"
  ],
  "layout": "hkjc",
- "note": "racecard_and_open_odds_20261226"
+ "note": "live_analysis_20261226_ST_3"
 }
